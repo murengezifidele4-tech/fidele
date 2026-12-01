@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -61,6 +60,7 @@
             padding: 120px 10% 60px;
             background:
                 linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                url("drum-hero.jpg"),
                 url("https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=1800&q=85");
             background-size: cover;
             background-position: center;
@@ -94,6 +94,9 @@
             text-decoration: none;
             border-radius: 5px;
             font-weight: bold;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
             transition: 0.3s;
         }
 
@@ -159,7 +162,7 @@
             margin-bottom: 10px;
         }
 
-        /* Performances */
+        /* Performances & Photo Upload */
         .performances {
             background: #181818;
             text-align: center;
@@ -168,6 +171,67 @@
         .performances p {
             color: #ccc;
             font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        /* Hide default file input */
+        #photo-input {
+            display: none;
+        }
+
+        .upload-box {
+            max-width: 500px;
+            margin: 0 auto 40px;
+            padding: 25px;
+            background: #202020;
+            border-radius: 10px;
+            border: 1px dashed #ff4500;
+        }
+
+        .upload-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .custom-upload-btn {
+            background: transparent;
+            border: 2px solid #ff4500;
+            color: #ff4500;
+        }
+
+        .custom-upload-btn:hover {
+            background: #ff4500;
+            color: white;
+        }
+
+        #preview {
+            display: none;
+            margin: 20px auto 0;
+            max-width: 260px;
+            border-radius: 8px;
+            border: 2px solid #ff4500;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            background: #202020;
+            border-radius: 10px;
+            overflow: hidden;
+            border-bottom: 3px solid #ff4500;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
         }
 
         /* Contact */
@@ -288,55 +352,30 @@
         </div>
     </section>
 
-   <!-- About Me Section -->
-<section class="about" id="about">
+    <!-- About Me Section -->
+    <section class="about" id="about">
+        <h2 class="section-title">ABOUT <span>ME</span></h2>
 
-    <h2 class="section-title">ABOUT <span>ME</span></h2>
+        <p>
+            My name is Fidele, also known as Fidele the Drummer.
+            I am a passionate drummer, musician, and creative individual
+            who believes in the power of music to bring people together.
+            Music is more than just a hobby to me; it is a way of
+            expressing myself, communicating emotions, and inspiring others.
 
-    <p>
-        My name is Fidele, also known as Fidele the Drummer.
-        I am a passionate drummer, musician, and creative individual
-        who believes in the power of music to bring people together.
-        Music is more than just a hobby to me; it is a way of
-        expressing myself, communicating emotions, and inspiring others.
+            <br><br>
 
-        <br><br>
+            My musical journey has helped me develop discipline,
+            patience, creativity, teamwork, and confidence.
+            As a drummer, I enjoy exploring different rhythms,
+            improving my techniques, and collaborating with other
+            musicians to create unforgettable live experiences.
+        </p>
+    </section>
 
-        My musical journey has helped me develop discipline,
-        patience, creativity, teamwork, and confidence.
-        As a drummer, I enjoy exploring different rhythms,
-        improving my techniques, and collaborating with other
-        musicians to create beautiful musical experiences.
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
 
-        <br><br>
-
-        Regarding my education, I completed my Ordinary Level
-        studies at <strong>GS Ntanza B</strong>, where I built
-        the foundation of my academic journey.
-
-        <br><br>
-
-        I continued my Advanced Level studies at
-        <strong>Agahozo-Shalom Youth Village (ASYV)</strong>,
-        an environment that has contributed to my personal,
-        academic, and leadership development.
-
-        <br><br>
-
-        Beyond music and education, I enjoy learning new skills,
-        working with others, taking on challenges, and discovering
-        opportunities that allow me to grow.
-        My goal is to continue developing as a musician,
-        sharing my talent with the world, and making a positive
-        impact through music.
-    </p>
-
-</section>
-
-   
-<!-- SKILLS SECTION -->
-
-<section class="skills" id="skills">
 
     <h2 class="section-title">MY <span>SKILLS & BACKGROUND</span></h2>
 
